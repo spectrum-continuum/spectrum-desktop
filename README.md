@@ -1,3 +1,44 @@
 <p align="center"><img src="icon.png" width="180" alt="Spectrum icon"></p>
 
 <h1 align="center">Spectrum Desktop</h1>
+
+<p align="center">Continuum's small AI model, running entirely on your Mac.</p>
+
+> **Beta (1.0.0b).** There is no download yet. The first release will appear on this page.
+
+## What it does
+
+- **Private.** Your messages stay on your Mac. The internet is only needed to download a model.
+- **Fast.** M1 runs on your Mac's graphics chip.
+- **Small to install.** The app comes with no models. You choose which to download.
+- **Saved chats.** Your conversations are kept on your Mac.
+
+## Models
+
+| Model | Download | What to expect |
+|---|---|---|
+| **M1** | about 640 MB | The main model. It remembers recent messages. |
+| **P0.1** | about 32 MB | An early prototype. Often wrong, and only reads your latest message. |
+
+Open **Settings** to download or uninstall a model.
+
+## Requirements
+
+- A Mac with Apple silicon (M1 chip or later)
+- About 1 GB of free memory while M1 is replying
+
+## Installing
+
+1. Open the `.dmg` and drag **Spectrum** to **Applications**.
+2. The beta is not yet signed by Apple, so macOS blocks it the first time. Open **System Settings → Privacy & Security** and choose **Open Anyway**.
+3. In Spectrum, open **Settings** and download a model.
+
+## Good to know
+
+Spectrum is a very small model. It can be wrong, repeat itself, or agree with something false, so check anything important.
+
+## Credits
+
+M1 is built on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) (Apache 2.0). The app uses [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Tauri](https://tauri.app).
+
+© Continuum Technologies
