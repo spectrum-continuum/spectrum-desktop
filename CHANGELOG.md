@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1b (17)
+
+- Cmd+F finds text in the open chat, and Cmd+, opens Settings.
+- Opening a saved chat selects the model it last used.
+- With no model downloaded, a new chat tells you to download one in Settings.
+- The version and build number are shown at the bottom of Settings.
+
 ## 1.0.1b (3)
 
 - While Spectrum is thinking, the seconds now count up next to the tokens: `Thinking for 5s | 14 tokens`.
