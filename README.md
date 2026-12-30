@@ -9,7 +9,7 @@
 ## What it does
 
 - **Private.** Your messages stay on your Mac. The internet is only needed to download a model.
-- **Fast.** M1 runs on your Mac's graphics chip.
+- **Fast.** The models run on your Mac's graphics chip.
 - **Small to install.** The app comes with no models. You choose which to download.
 - **Saved chats.** Your conversations are kept on your Mac.
 
@@ -17,7 +17,9 @@
 
 | Model | Download | What to expect |
 |---|---|---|
-| **M1** | about 640 MB | The main model. It remembers recent messages. |
+| **M1.1** | about 640 MB | The default. M1, trained further on code and on not making things up. |
+| **M1** | about 640 MB | The first full model. It remembers recent messages. |
+| **M0.9** | about 640 MB | An earlier model. Only reads your latest message. |
 | **P0.1** | about 32 MB | An early prototype. Often wrong, and only reads your latest message. |
 
 Open **Settings** to download or uninstall a model.
@@ -25,7 +27,7 @@ Open **Settings** to download or uninstall a model.
 ## Requirements
 
 - A Mac with Apple silicon (M1 chip or later)
-- About 1 GB of free memory while M1 is replying
+- About 1 GB of free memory while a model is replying
 
 ## Installing
 
@@ -39,6 +41,6 @@ Spectrum is a very small model. It can be wrong, repeat itself, or agree with so
 
 ## Credits
 
-M1 is built on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) (Apache 2.0). The app uses [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Tauri](https://tauri.app).
+M1.1, M1 and M0.9 are built on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) (Apache 2.0). The app uses [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Tauri](https://tauri.app).
 
 © Continuum Technologies
