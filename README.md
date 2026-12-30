@@ -4,7 +4,7 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-> **Beta (1.0.0b).** There is no download yet. The first release will appear on this page.
+<p align="center"><b>Version 1.0.1b (3)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 
@@ -12,6 +12,8 @@
 - **Fast.** The models run on your Mac's graphics chip.
 - **Small to install.** The app comes with no models. You choose which to download.
 - **Saved chats.** Your conversations are kept on your Mac.
+- **Shows its work.** See how long each reply took and how many tokens it used. A token is a word or part of a word.
+- **Themes.** Change the look in Settings.
 
 ## Models
 
@@ -31,9 +33,13 @@ Open **Settings** to download or uninstall a model.
 
 ## Installing
 
-1. Open the `.dmg` and drag **Spectrum** to **Applications**.
-2. The beta is not yet signed by Apple, so macOS blocks it the first time. Open **System Settings → Privacy & Security** and choose **Open Anyway**.
+1. Download the `.dmg` from [Releases](../../releases), open it and drag **Spectrum** to **Applications**.
+2. The beta is not checked by Apple yet, so macOS blocks it the first time. Open **System Settings → Privacy & Security** and choose **Open Anyway**.
 3. In Spectrum, open **Settings** and download a model.
+
+## Version numbers
+
+The version is followed by the build number in brackets: **1.0.1b (3)** is version 1.0.1, beta, build 3.
 
 ## Good to know
 
