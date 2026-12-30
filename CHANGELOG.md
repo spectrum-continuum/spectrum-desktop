@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1b (19)
+
+- A new design: a sidebar layout, a new home screen with starter cards, and green as the main color.
+- A new app icon.
+- Search your chats, and use Try again under the last reply.
+- Dark mode by default, with Light and Match this device in Settings. These replace the old themes and accent colors.
+- "More models" opens beside the model menu.
+
 ## 1.0.1b (17)
 
 - Cmd+F finds text in the open chat, and Cmd+, opens Settings.

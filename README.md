@@ -4,7 +4,7 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-<p align="center"><b>Version 1.0.1b (17)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b>Version 1.0.1b (19)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 
@@ -13,7 +13,7 @@
 - **Small to install.** The app comes with no models. You choose which to download.
 - **Saved chats.** Your conversations are kept on your Mac.
 - **Shows its work.** See how long each reply took and how many tokens it used. A token is a word or part of a word.
-- **Themes.** Change the look in Settings.
+- **Light and dark.** Dark to start with. Change it in Settings.
 
 ## Models
 
@@ -39,7 +39,7 @@ Open **Settings** to download or uninstall a model.
 
 ## Version numbers
 
-The version is followed by the build number in brackets: **1.0.1b (17)** is version 1.0.1, beta, build 17. The build number counts the changes made to the app.
+The version is followed by the build number in brackets: **1.0.1b (19)** is version 1.0.1, beta, build 19. The build number counts the changes made to the app.
 
 ## Good to know
 
