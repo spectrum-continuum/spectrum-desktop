@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1b (20)
+
+- Jokes and "Try again" now give different answers instead of the same one every time.
+- "More models" opens to the side of the model menu.
+
 ## 1.0.1b (19)
 
 - A new design: a sidebar layout, a new home screen with starter cards, and green as the main color.
