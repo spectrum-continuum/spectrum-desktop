@@ -4,11 +4,11 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-<p align="center"><b>Version 1.0.1b (20)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b>Version 1.0.1b (24)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 
-- **Private.** Your messages stay on your Mac. The internet is only needed to download a model.
+- **Private.** Your messages stay on your Mac. The internet is needed to sign in the first time, to download a model and to check for new versions.
 - **Fast.** The models run on your Mac's graphics chip.
 - **Small to install.** The app comes with no models. You choose which to download.
 - **Saved chats.** Your conversations are kept on your Mac.
@@ -28,6 +28,7 @@ Open **Settings** to download or uninstall a model.
 
 ## Requirements
 
+- An account (email and password), free to create in the app
 - A Mac with Apple silicon (M1 chip or later)
 - About 1 GB of free memory while a model is replying
 
@@ -35,11 +36,12 @@ Open **Settings** to download or uninstall a model.
 
 1. Download the `.dmg` from [Releases](../../releases), open it and drag **Spectrum** to **Applications**.
 2. The beta is not checked by Apple yet, so macOS blocks it the first time. Open **System Settings → Privacy & Security** and choose **Open Anyway**.
-3. In Spectrum, open **Settings** and download a model.
+3. In Spectrum, create an account and confirm it from the email you get.
+4. Open **Settings** and download a model.
 
 ## Version numbers
 
-The version is followed by the build number in brackets: **1.0.1b (20)** is version 1.0.1, beta, build 20. The build number counts the changes made to the app.
+The version is followed by the build number in brackets: **1.0.1b (24)** is version 1.0.1, beta, build 24. The build number counts the changes made to the app.
 
 ## Good to know
 

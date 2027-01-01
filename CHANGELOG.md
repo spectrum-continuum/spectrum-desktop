@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1b (24)
+
+- Spectrum now asks you to sign in. Your chats still stay on your Mac.
+- It tells you when a new version is out. You can turn this off.
+- A wider Settings window.
+
 ## 1.0.1b (20)
 
 - Jokes and "Try again" now give different answers instead of the same one every time.
