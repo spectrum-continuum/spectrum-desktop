@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.6b (38)
+
+- No account needed. Spectrum opens straight into the chat.
+- M0.9 moved to "More models", next to P0.1.
+- A clearer description for M1.1.
+
 ## 1.0.1b (24)
 
 - Spectrum now asks you to sign in. Your chats still stay on your Mac.
