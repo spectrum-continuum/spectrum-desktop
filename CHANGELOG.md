@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.11b (61)
+
+- The Versions dropdown in Settings now lines up with the models list, edge to edge, with the size text centered in each row: no more empty space on either side.
+
 ## 1.6.10b (60)
 
 - The Versions dropdown in Settings is wider, so its sides look more even.
