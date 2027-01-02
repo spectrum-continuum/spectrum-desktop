@@ -4,7 +4,7 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-<p align="center"><b>Version 1.4.6b (38)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b>Version 1.4.7b (39)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 
@@ -39,7 +39,7 @@ Open **Settings** to download or uninstall a model.
 
 ## Version numbers
 
-The version is followed by the build number in brackets: **1.4.6b (38)** is version 1.4.6, beta, build 38. The build number counts the changes made to the app.
+The version is followed by the build number in brackets: **1.4.7b (39)** is version 1.4.7, beta, build 39. The build number counts the changes made to the app.
 
 ## Good to know
 

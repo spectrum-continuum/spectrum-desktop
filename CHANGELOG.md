@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.7b (39)
+
+- Small cleanup inside the app. Nothing changes in how it works.
+
 ## 1.4.6b (38)
 
 - No account needed. Spectrum opens straight into the chat.
