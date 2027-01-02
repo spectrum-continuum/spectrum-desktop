@@ -4,7 +4,7 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-<p align="center"><b>Version 1.6.5b (55)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b>Version 1.6.6b (56)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 

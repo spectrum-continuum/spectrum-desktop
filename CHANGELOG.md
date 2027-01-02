@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.6b (56)
+
+- The Versions dropdown in Settings is now sized to what it holds and sits centered under the model's row, instead of stretching across the list.
+
 ## 1.6.5b (55)
 
 - **Spectrum M2**, our newest model, is in the app: short code, simple maths, everyday questions and using tools. It comes in two sizes, about 1.2 GB compressed or 2.2 GB uncompressed, and Settings shows one M2 row with a Versions dropdown to download or remove either.
