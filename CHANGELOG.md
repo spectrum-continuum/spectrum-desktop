@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.10b (60)
+
+- The Versions dropdown in Settings is wider, so its sides look more even.
+
 ## 1.6.9b (59)
 
 - **Check for updates in Settings.** A button under Updates looks for a new version; if there is one, it shows the version and build, what the release says about itself, and Update or Not now.
