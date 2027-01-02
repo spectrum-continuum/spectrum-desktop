@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.9b (59)
+
+- **Check for updates in Settings.** A button under Updates looks for a new version; if there is one, it shows the version and build, what the release says about itself, and Update or Not now.
+- The Versions dropdown in Settings hangs from the row's right edge, at the width of what it holds.
+
 ## 1.6.7b (57)
 
 - **Update now updates Spectrum by itself.** Clicking Update downloads the new version, checks it, puts it in place and restarts Spectrum. No more downloading a file and dragging it into Applications. (Getting to this version still works the old way, because the app doing the updating is the old one.)
