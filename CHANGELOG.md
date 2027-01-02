@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.7b (57)
+
+- **Update now updates Spectrum by itself.** Clicking Update downloads the new version, checks it, puts it in place and restarts Spectrum. No more downloading a file and dragging it into Applications. (Getting to this version still works the old way, because the app doing the updating is the old one.)
+
 ## 1.6.6b (56)
 
 - The Versions dropdown in Settings is now sized to what it holds and sits centered under the model's row, instead of stretching across the list.
