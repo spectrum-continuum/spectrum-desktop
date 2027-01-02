@@ -4,7 +4,7 @@
 
 <p align="center">Continuum's small AI model, running entirely on your Mac.</p>
 
-<p align="center"><b>Version 1.4.7b (39)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<p align="center"><b>Version 1.6.5b (55)</b> · Beta · <a href="../../releases">Download</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 ## What it does
 
@@ -19,6 +19,7 @@
 
 | Model | Download | What to expect |
 |---|---|---|
+| **M2** | about 1.2 GB, or 2.2 GB uncompressed | The newest. Short code, simple maths, everyday questions, and it can use tools. |
 | **M1.1** | about 640 MB | The default. M1, trained further on code and on not making things up. |
 | **M1** | about 640 MB | The first full model. It remembers recent messages. |
 | **M0.9** | about 640 MB | An earlier model. Only reads your latest message. |
@@ -39,7 +40,7 @@ Open **Settings** to download or uninstall a model.
 
 ## Version numbers
 
-The version is followed by the build number in brackets: **1.4.7b (39)** is version 1.4.7, beta, build 39. The build number counts the changes made to the app.
+The version is followed by the build number in brackets: **1.6.5b (55)** is version 1.6.5, beta, build 55. The build number counts the changes made to the app.
 
 ## Good to know
 
@@ -47,6 +48,6 @@ Spectrum is a very small model. It can be wrong, repeat itself, or agree with so
 
 ## Credits
 
-M1.1, M1 and M0.9 are built on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) (Apache 2.0). The app uses [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Tauri](https://tauri.app).
+M2 is built on [MiniCPM5-1B](https://huggingface.co/openbmb/MiniCPM5-1B) (Apache 2.0). M1.1, M1 and M0.9 are built on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) (Apache 2.0). The app uses [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Tauri](https://tauri.app).
 
 © Continuum Technologies

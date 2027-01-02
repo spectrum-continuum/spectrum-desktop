@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.5b (55)
+
+- **Spectrum M2**, our newest model, is in the app: short code, simple maths, everyday questions and using tools. It comes in two sizes, about 1.2 GB compressed or 2.2 GB uncompressed, and Settings shows one M2 row with a Versions dropdown to download or remove either.
+- M2 can think before answering. The Effort setting, Low or High, shows beside the model's name; Low (the default) answers straight away, High thinks first and is slower.
+- Tools, for M2: a calculator, unit and currency conversion, the weather, Wikipedia and reading a web page. Each can be turned off in Settings. The web ones send what you ask to those sites.
+- New chats start on M2 when it is installed.
+
 ## 1.4.7b (39)
 
 - Small cleanup inside the app. Nothing changes in how it works.
